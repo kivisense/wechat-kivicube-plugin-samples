@@ -1,0 +1,20 @@
+<kivicube-scene
+  class="kivicube"
+  hide-scan="{{true}}"
+  hide-loading="{{true}}"
+  binderror="onSceneError"
+  bindsceneStart="showScanFrame"
+  bindtracked="onTracked"
+  bindlostTrack="showScanFrame"
+  scene-id="3Rw412p4oM442P087W0YnUrPqG191Rb6"
+  image2dLicense="{{license}}"
+/>
+<view wx:if="{{sceneState === 'loading' || sceneState === 'error'}}" class="scene-tip">
+  {{sceneState === 'loading' ? '加载中...' : '场景加载失败'}}
+</view>
+<image
+  class="scan-frame"
+  hidden="{{sceneState !== 'scanning'}}"
+  src="./thumbnail.png"
+  mode="widthFix"
+/>

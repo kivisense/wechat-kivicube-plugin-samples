@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "kivicube-scene": "plugin://kivicube/kivicube-scene"
+  },
+  "componentPlaceholder": {
+    "kivicube-scene": "view"
+  }
+}

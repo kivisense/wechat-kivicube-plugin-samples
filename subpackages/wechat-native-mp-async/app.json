@@ -1,0 +1,29 @@
+{
+  "pages": ["pages/index/index"],
+  "subpackages": [
+    {
+      "root": "business",
+      "pages": ["pages/index"]
+    },
+    {
+      "root": "Kivicube",
+      "pages": ["placeholder"],
+      "plugins": {
+        "kivicube": {
+          "version": "2.17.33",
+          "provider": "wx3bbab3920eabccb2"
+        }
+      }
+    }
+  ],
+  "preloadRule": {
+    "pages/index/index": {
+      "network": "all",
+      "packages": ["Kivicube"]
+    }
+  },
+  "window": {
+    "navigationBarTitleText": "分包异步化示例"
+  },
+  "style": "v2"
+}

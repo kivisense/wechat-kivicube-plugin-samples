@@ -1,0 +1,29 @@
+.kivicube {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+.scene-tip,
+.scan-frame {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.scene-tip {
+  padding: 16rpx 32rpx;
+  border-radius: 12rpx;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+}
+
+.scan-frame {
+  width: 70vw;
+  max-width: 90vh;
+  border: 2px solid #fff;
+  opacity: 0.6;
+}
