@@ -11,7 +11,7 @@ export default {
   },
   plugins: {
     kivicube: {
-      version: "2.17.3",
+      version: "2.17.33",
       provider: "wx3bbab3920eabccb2"
     }
   }
