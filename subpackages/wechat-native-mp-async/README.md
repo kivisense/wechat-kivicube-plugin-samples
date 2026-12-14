@@ -22,14 +22,6 @@
 2. 在同一文件中，通过 `componentPlaceholder` 为 `kivicube-scene` 指定占位组件 `view`。如果插件还没加载完成，微信会先渲染占位组件，加载完成后自动替换为场景组件。
 3. 在 [业务页面模板](./business/pages/index.wxml) 中直接使用 `<kivicube-scene>`，通过 `scene-id` 指定要展示的 AR 场景。
 
-## 什么时候显示扫描框？
-
-分包下载完成后，AR 场景还需要初始化。示例通过 `hide-loading` 和 `hide-scan` 关闭插件内置提示，由[业务页面](./business/pages/index.js)根据场景事件控制显示。
-
-- 进入页面时显示「加载中...」，收到 `sceneStart` 后切换为扫描框。
-- 识别到目标时（`tracked`）隐藏扫描框，丢失追踪时（`lostTrack`）重新显示。
-- 加载期间收到 `error` 时显示「场景加载失败」。
-
 ## 为什么把扫描框图片放在本地？
 
 示例特意把 [thumbnail.png](./business/pages/thumbnail.png) 放在 `business` 分包中，用来演示拆分前后的体积差异。按图片约 290 KB、Kivicube 插件约 1900 KB 估算，两者放在同一个分包中就会超过微信的 2 MB 上限。拆分后，图片和插件分别计入各自的分包。
